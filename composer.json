@@ -1,0 +1,19 @@
+{
+    "name": "deepak/phpoops",
+    "description": "This is for learning purpose",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "deepak rai",
+            "email": "dpkrai96@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload":{
+        "psr-4":{
+            "App\\":"app/"
+        }
+    }
+}
